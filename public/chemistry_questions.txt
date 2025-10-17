@@ -1,0 +1,25 @@
+Question: What is the chemical symbol for water? Options: A) H2O, B) CO2, C) O2. Answer: A
+Question: What is the most abundant gas in the Earth's atmosphere? Options: A) Oxygen, B) Nitrogen, C) Carbon Dioxide. Answer: B
+Question: What is the pH of a neutral solution? Options: A) 0, B) 7, C) 14. Answer: B
+Question: What is the chemical formula for table salt? Options: A) NaCl, B) KCl, C) CaCl2. Answer: A
+Question: What is the process of a solid changing directly into a gas called? Options: A) Evaporation, B) Condensation, C) Sublimation. Answer: C
+Question: What is the atomic number of Carbon? Options: A) 6, B) 12, C) 14. Answer: A
+Question: What is the main component of natural gas? Options: A) Methane, B) Ethane, C) Propane. Answer: A
+Question: What is the chemical name for baking soda? Options: A) Sodium chloride, B) Sodium bicarbonate, C) Sodium carbonate. Answer: B
+Question: What is the hardest known natural material? Options: A) Gold, B) Iron, C) Diamond. Answer: C
+Question: What is the process of rusting an example of? Options: A) Oxidation, B) Reduction, C) Neutralization. Answer: A
+Question: What is the chemical formula for glucose? Options: A) C6H12O6, B) C12H22O11, C) CH4. Answer: A
+Question: What is the study of carbon-containing compounds called? Options: A) Inorganic chemistry, B) Organic chemistry, C) Physical chemistry. Answer: B
+Question: What is the element with the chemical symbol 'Fe'? Options: A) Iron, B) Gold, C) Silver. Answer: A
+Question: What is the process of separating a solid from a liquid by passing it through a filter called? Options: A) Distillation, B) Filtration, C) Evaporation. Answer: B
+Question: What is the charge of a proton? Options: A) Positive, B) Negative, C) Neutral. Answer: A
+Question: What is the chemical formula for sulfuric acid? Options: A) H2SO4, B) HCl, C) HNO3. Answer: A
+Question: What is the process of joining small molecules to form a large molecule called? Options: A) Polymerization, B) Cracking, C) Isomerization. Answer: A
+Question: What is the element with the chemical symbol 'O'? Options: A) Osmium, B) Oxygen, C) Gold. Answer: B
+Question: What is the chemical formula for ammonia? Options: A) NH3, B) CH4, C) H2O. Answer: A
+Question: What is the process of a substance reacting with oxygen to produce heat and light called? Options: A) Combustion, B) Decomposition, C) Synthesis. Answer: A
+Question: What is the element with the chemical symbol 'Au'? Options: A) Silver, B) Gold, C) Aluminum. Answer: B
+Question: What is the chemical formula for carbon dioxide? Options: A) CO, B) CO2, C) C2O. Answer: B
+Question: What is the process of breaking down a compound into simpler substances called? Options: A) Synthesis, B) Decomposition, C) Combustion. Answer: B
+Question: What is the element with the chemical symbol 'Ag'? Options: A) Silver, B) Gold, C) Argon. Answer: A
+Question: What is the chemical formula for methane? Options: A) CH4, B) C2H6, C) C3H8. Answer: A

@@ -1,0 +1,25 @@
+Question: What is the SI unit of force? Options: A) Watt, B) Joule, C) Newton. Answer: C
+Question: What is the formula for calculating speed? Options: A) Distance / Time, B) Time / Distance, C) Distance * Time. Answer: A
+Question: What is the acceleration due to gravity on Earth? Options: A) 9.8 m/s^2, B) 10 m/s^2, C) 9.8 m/s. Answer: A
+Question: What is Newton's first law of motion? Options: A) F=ma, B) Law of inertia, C) Action-reaction. Answer: B
+Question: What is the speed of light in a vacuum? Options: A) 3x10^8 m/s, B) 3x10^6 m/s, C) 3x10^9 m/s. Answer: A
+Question: What is the unit of electrical resistance? Options: A) Volt, B) Ampere, C) Ohm. Answer: C
+Question: What is the formula for Ohm's law? Options: A) V=IR, B) P=VI, C) F=ma. Answer: A
+Question: What is the energy of motion called? Options: A) Potential energy, B) Kinetic energy, C) Chemical energy. Answer: B
+Question: What is the law of conservation of energy? Options: A) Energy can be created, B) Energy cannot be created or destroyed, C) Energy is always lost. Answer: B
+Question: What is the charge of an electron? Options: A) Positive, B) Negative, C) Neutral. Answer: B
+Question: What is the formula for work done? Options: A) Force * Distance, B) Force / Distance, C) Power * Time. Answer: A
+Question: What is the unit of power? Options: A) Watt, B) Joule, C) Newton. Answer: A
+Question: What is the relationship between frequency and wavelength of light? Options: A) c = fλ, B) c = f/λ, C) c = λ/f. Answer: A
+Question: What is the principle of a lever? Options: A) It reduces the effort needed to lift a load, B) It increases the effort, C) It has no effect. Answer: A
+Question: What is the unit of pressure? Options: A) Pascal, B) Newton, C) Joule. Answer: A
+Question: What is the difference between mass and weight? Options: A) They are the same, B) Mass is the amount of matter, weight is the force of gravity, C) Weight is the amount of matter, mass is the force of gravity. Answer: B
+Question: What is the phenomenon of splitting of light into its constituent colors called? Options: A) Reflection, B) Refraction, C) Dispersion. Answer: C
+Question: What is the focal length of a plane mirror? Options: A) Zero, B) Infinity, C) 1. Answer: B
+Question: What is the device used to measure temperature? Options: A) Barometer, B) Thermometer, C) Ammeter. Answer: B
+Question: What is the unit of magnetic field strength? Options: A) Tesla, B) Weber, C) Henry. Answer: A
+Question: What is the process of a liquid changing into a gas called? Options: A) Condensation, B) Evaporation, C) Sublimation. Answer: B
+Question: What is the formula for density? Options: A) Mass / Volume, B) Volume / Mass, C) Mass * Volume. Answer: A
+Question: What is the escape velocity from Earth? Options: A) 11.2 km/s, B) 11.2 m/s, C) 1.12 km/s. Answer: A
+Question: What is the instrument used to see distant objects? Options: A) Microscope, B) Telescope, C) Periscope. Answer: B
+Question: What is the color of the sky on a clear day? Options: A) Blue, B) Red, C) Green. Answer: A
